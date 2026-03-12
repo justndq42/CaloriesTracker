@@ -30,16 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		748F63AE2F5EB80400415279 /* CaloriesTracker */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CaloriesTracker;
-			sourceTree = "<group>";
-		};
-		748F63BF2F5EB80600415279 /* CaloriesTrackerTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CaloriesTrackerTests;
-			sourceTree = "<group>";
-		};
 		748F63C92F5EB80600415279 /* CaloriesTrackerUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = CaloriesTrackerUITests;
@@ -75,8 +65,6 @@
 		748F63A32F5EB80400415279 = {
 			isa = PBXGroup;
 			children = (
-				748F63AE2F5EB80400415279 /* CaloriesTracker */,
-				748F63BF2F5EB80600415279 /* CaloriesTrackerTests */,
 				748F63C92F5EB80600415279 /* CaloriesTrackerUITests */,
 				748F63AD2F5EB80400415279 /* Products */,
 			);
@@ -107,9 +95,6 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				748F63AE2F5EB80400415279 /* CaloriesTracker */,
-			);
 			name = CaloriesTracker;
 			packageProductDependencies = (
 			);
@@ -129,9 +114,6 @@
 			);
 			dependencies = (
 				748F63BE2F5EB80600415279 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				748F63BF2F5EB80600415279 /* CaloriesTrackerTests */,
 			);
 			name = CaloriesTrackerTests;
 			packageProductDependencies = (
@@ -175,6 +157,7 @@
 				TargetAttributes = {
 					748F63AB2F5EB80400415279 = {
 						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
 					};
 					748F63BB2F5EB80600415279 = {
 						CreatedOnToolsVersion = 26.2;
@@ -392,6 +375,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -413,6 +397,8 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "CaloriesTracker/CaloriesTracker-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 			};
@@ -423,6 +409,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -444,6 +431,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "CaloriesTracker/CaloriesTracker-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 			};
